@@ -1,0 +1,10 @@
+{
+  "description": "Gerencie mensagens, prioridades, programação e comunicação de painéis eletrônicos de trânsito em uma plataforma para operadores locais e centrais.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
